@@ -1,0 +1,21 @@
+/* controls the layout of the image and text columns */
+.row {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* adds spacing around the image and text columns */
+.row > div:first-child {
+  padding-left: 30px;
+}
+
+.row > div:last-child {
+  padding-right: 30px;
+}
+
+/* maintains image proportions within the Bootstrap column */
+.row img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
